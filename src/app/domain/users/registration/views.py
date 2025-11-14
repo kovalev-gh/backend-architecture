@@ -2,7 +2,7 @@ from dependency_injector import wiring
 from fastapi import APIRouter, Depends
 from starlette import status
 
-from app.containers import Container
+from app.core.containers import Container
 from app.domain.users.core.schemas import (
     EmailForCode,
     UserCredentialsRegist,

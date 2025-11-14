@@ -6,7 +6,7 @@ from a8t_tools.db import pagination as pg
 from a8t_tools.db import sorting as sr
 
 from app.domain.clips.schemas import ClipDetailsFull
-from app.domain.common.schemas import APIModel
+from app.common.schemas import APIModel
 from app.domain.news.schemas import NewsDetailsFull
 from app.domain.projects.schemas import Project, ProjectDetailsFull
 

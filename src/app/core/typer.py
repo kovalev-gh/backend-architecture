@@ -8,7 +8,7 @@ from a8t_tools.db.exceptions import DatabaseError
 from loguru import logger
 
 import app.domain
-from app.containers import Container
+from app.core.containers import Container
 from app.domain.users.core.schemas import StaffCreate, UserCreate
 from app.domain.users.permissions.schemas import BasePermissions
 

@@ -1,6 +1,6 @@
 from a8t_tools.security.hashing import PasswordHashService
 
-from app.domain.common.models import EmailCode
+from app.common.models import EmailCode
 from app.domain.notifications.commands import EmailSender
 from app.domain.users.core import schemas
 from app.domain.users.core.commands import UserCreateCommand

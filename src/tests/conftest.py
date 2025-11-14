@@ -10,7 +10,7 @@ from celery import Celery
 from freezegun import freeze_time
 
 import app.domain
-from app.fastapi import fastapi_app
+from app.core.fastapi import fastapi_app
 from tests import __root_dir__, utils
 
 

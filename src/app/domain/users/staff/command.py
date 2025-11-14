@@ -5,7 +5,7 @@ from uuid import UUID
 
 from a8t_tools.storage.facade import FileStorage
 
-from app.domain.common.exceptions import NotFoundError
+from app.common.exceptions import NotFoundError
 from app.domain.storage.attachments.repositories import AttachmentRepository
 from app.domain.storage.attachments.schemas import (
     AttachmentCreate,

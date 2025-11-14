@@ -3,8 +3,8 @@ from contextvars import ContextVar
 
 from a8t_tools.security import tokens
 
-from app.domain.common import enums
-from app.domain.common.exceptions import AuthError
+from app.common.import enums
+from app.common.exceptions import AuthError
 from app.domain.users.auth import schemas
 from app.domain.users.core.queries import UserRetrieveQuery
 from app.domain.users.core.schemas import UserDetails

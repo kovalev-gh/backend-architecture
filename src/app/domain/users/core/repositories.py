@@ -9,8 +9,8 @@ from sqlalchemy import ColumnElement, and_, func, insert, select
 from sqlalchemy.orm import selectinload
 from sqlalchemy.sql.base import ExecutableOption
 
-from app.domain.common import enums, models
-from app.domain.common.schemas import IdContainer, IdContainerTables
+from app.common.import enums, models
+from app.common.schemas import IdContainer, IdContainerTables
 from app.domain.users.core import schemas
 from app.domain.users.core.schemas import UserCreate, UserPartialUpdate
 from app.domain.users.staff.schemas import (

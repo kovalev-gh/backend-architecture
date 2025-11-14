@@ -3,7 +3,7 @@ from uuid import UUID
 
 from pydantic import BaseModel
 
-from app.domain.common.schemas import APIModel
+from app.common.schemas import APIModel
 
 
 class TokenResponse(APIModel):

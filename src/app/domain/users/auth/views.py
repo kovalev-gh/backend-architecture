@@ -4,7 +4,7 @@ from fastapi import APIRouter, Body, Depends, Header, HTTPException, Query, Requ
 from starlette import status
 from starlette.responses import JSONResponse
 
-from app.containers import Container
+from app.core.containers import Container
 from app.domain.users.auth.commands import (
     TokenRefreshCommand,
     UserAuthenticateCommand,

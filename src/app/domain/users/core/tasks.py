@@ -7,9 +7,9 @@ from a8t_tools.bus.consumer import consume
 from celery import current_task
 from dependency_injector import wiring
 
-from app.containers import Container
-from app.domain.common.enums import TaskNames
-from app.domain.common.schemas import IdContainer
+from app.core.containers import Container
+from app.common.enums import TaskNames
+from app.common.schemas import IdContainer
 from app.domain.news.repositories import ReminderNewsRepository
 from app.domain.news.schemas import TaskIdCreate
 from app.domain.users.core.commands import EmailSenderCommand, UserActivateCommand

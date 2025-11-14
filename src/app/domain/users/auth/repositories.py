@@ -3,7 +3,7 @@ import uuid
 from a8t_tools.db.transactions import AsyncDbTransaction
 from sqlalchemy import delete, insert, select
 
-from app.domain.common import models
+from app.common.import models
 from app.domain.users.auth import schemas
 
 

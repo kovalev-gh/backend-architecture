@@ -8,7 +8,7 @@ from dependency_injector import wiring
 from fastapi import APIRouter, Depends, Form, Header, UploadFile
 
 from app.api import deps
-from app.containers import Container
+from app.core.containers import Container
 from app.domain.storage.attachments import schemas as AttachmentSchema
 from app.domain.users.core import schemas
 from app.domain.users.management.queries import UserManagementListQuery

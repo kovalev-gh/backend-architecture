@@ -7,9 +7,9 @@ from starlette.middleware.cors import CORSMiddleware
 import app
 import app.domain
 from app.api import endpoints, exception_handlers
-from app.api.deps import user_token_dep_factory
-from app.config import Settings
-from app.containers import Container
+from app.core.dependencies import user_token_dep_factory
+from app.core.config import Settings
+from app.core.containers import Container
 
 
 def create_fastapi_app(project_name: str, version: str, description: str) -> FastAPI:

@@ -3,7 +3,7 @@ from unittest.mock import Mock
 import pytest
 from a8t_tools.db.transactions import AsyncDbTransaction, _on_commit_registry
 
-from app.config import Settings
+from app.core.config import Settings
 
 pytestmark = pytest.mark.asyncio
 

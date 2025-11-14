@@ -7,7 +7,7 @@ from dependency_injector.wiring import Provide
 from fastapi import APIRouter, Depends, Header, UploadFile, status
 
 from app.api import deps
-from app.containers import Container
+from app.core.containers import Container
 from app.domain.storage.attachments import schemas as attachments
 from app.domain.users.core.schemas import StaffDetails, UserDetails
 from app.domain.users.profile import schemas

@@ -6,10 +6,10 @@ from a8t_tools.bus.producer import TaskProducer
 from a8t_tools.security.hashing import PasswordHashService
 from loguru import logger
 
-from app.domain.common import enums
-from app.domain.common.exceptions import NotFoundError
-from app.domain.common.models import PasswordResetCode
-from app.domain.common.schemas import IdContainer
+from app.common.import enums
+from app.common.exceptions import NotFoundError
+from app.common.models import PasswordResetCode
+from app.common.schemas import IdContainer
 from app.domain.notifications.commands import EmailSender
 from app.domain.projects.repositories import ProjectRepository
 from app.domain.users.core import schemas

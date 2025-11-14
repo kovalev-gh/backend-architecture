@@ -2,7 +2,7 @@ from uuid import UUID
 
 from a8t_tools.db.pagination import Paginated
 
-from app.domain.common.exceptions import NotFoundError
+from app.common.exceptions import NotFoundError
 from app.domain.users.core import schemas
 from app.domain.users.core.repositories import (
     StaffRepository,

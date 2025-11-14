@@ -1,4 +1,4 @@
-from app.containers import Container
+from app.core.containers import Container
 
 
 class TestAuth:

@@ -12,9 +12,9 @@ from a8t_tools.security.hashing import PasswordHashService
 from dotenv import load_dotenv
 from fastapi import HTTPException
 
-from app.domain.common import enums
-from app.domain.common.exceptions import AuthError
-from app.domain.common.schemas import IdContainer
+from app.common.import enums
+from app.common.exceptions import AuthError
+from app.common.schemas import IdContainer
 from app.domain.storage.attachments.repositories import AttachmentRepository
 from app.domain.storage.attachments.schemas import AttachmentCreateFull
 from app.domain.users.auth.queries import TokenPayloadQuery
@@ -31,7 +31,7 @@ from app.domain.users.core import schemas
 from app.domain.users.core.queries import UserRetrieveByEmailQuery, UserRetrieveQuery
 from app.domain.users.core.repositories import UserRepository
 from app.domain.users.core.schemas import UserCredentials, UserInternal
-from app.redis import get_redis
+from app.core.redis import get_redis
 
 load_dotenv()
 

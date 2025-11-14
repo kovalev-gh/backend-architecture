@@ -1,7 +1,7 @@
 from typing import Any
 
-from app.domain.common import enums
-from app.domain.common.enums import ErrorCodes
+from app.common.import enums
+from app.common.enums import ErrorCodes
 
 
 class GenericApiError(Exception):

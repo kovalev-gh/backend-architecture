@@ -13,7 +13,7 @@ from a8t_tools.storage.s3_storage import S3StorageBackend
 from celery import Celery
 from dependency_injector import containers, providers
 
-from app.config import Settings
+from app.core.config import Settings
 from app.domain.clips.containers import ClipContainer
 from app.domain.directions.containers import DirectionsContainer
 from app.domain.news.containers import NewsContainer

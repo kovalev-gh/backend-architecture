@@ -2,8 +2,8 @@ from typing import Any
 
 import pytest
 
-from app.domain.common import enums
-from app.domain.common.models import EmailCode, PasswordResetCode
+from app.common.import enums
+from app.common.models import EmailCode, PasswordResetCode
 from app.domain.users.auth import schemas
 from tests import factories, utils
 

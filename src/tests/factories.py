@@ -1,6 +1,6 @@
 import factory
 
-from app.domain.common import enums, models
+from app.common.import enums, models
 from tests import utils
 
 
