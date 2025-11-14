@@ -1,6 +1,6 @@
 from typing import Any
 
-from app.common.import enums
+from app.common import enums
 from app.common.enums import ErrorCodes
 
 
