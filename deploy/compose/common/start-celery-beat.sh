@@ -3,5 +3,4 @@
 set -o errexit
 set -o nounset
 
-
-celery -A app.celery beat -l INFO
+celery -A app.core.celery beat -l INFO
