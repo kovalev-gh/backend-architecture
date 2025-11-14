@@ -48,7 +48,7 @@ services:
       - ./src:/src
       - fastapi_media:/media
     environment:
-      - MODULE_NAME=app.fastapi
+      - MODULE_NAME=app.core.fastapi
     depends_on:
       - postgres
       - rabbitmq
